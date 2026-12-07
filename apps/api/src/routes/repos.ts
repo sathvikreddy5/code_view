@@ -1,18 +1,14 @@
 import { Router } from "express";
 import { z } from "zod";
-
 import {
   getRepositoryMetadata,
   downloadRepositoryArchive,
 } from "../services/github.service.js";
 import { persistRepositoryAnalysis } from "../services/persistence.service.js";
-
 import { analyzeExtractedRepository } from "../services/analysis.service.js";
-
 import { extractRepositoryArchive } from "../utils/safe-extract.js";
 
 const router = Router();
-
 const createRepositorySchema = z.object({
   url: z.string().url("A valid repository URL is required."),
 });
@@ -54,7 +50,7 @@ router.post("/", async (req, res) => {
     const extracted = await extractRepositoryArchive(archive);
     cleanup = extracted.cleanup;
 
-    // 4. Scan the repository and build its dependency graph.
+    // 4. Scan the repository and build its dependency graphh
     const result = await analyzeExtractedRepository(extracted.rootDir);
 
     const persistence = await persistRepositoryAnalysis({
