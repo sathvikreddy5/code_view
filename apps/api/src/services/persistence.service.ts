@@ -1,5 +1,4 @@
 import path from "node:path";
-
 import { prisma } from "../config/prisma.js";
 import type { RepositoryScanResult } from "./repository-scanner.service.js";
 import type { CompleteRepositoryAnalysis } from "./analysis.service.js";
@@ -386,6 +385,7 @@ export async function persistRepositoryAnalysis(
     {
       maxWait: 10_000,
       timeout: 120_000,
+      
     },
   );
 }
