@@ -2,7 +2,6 @@
    CODEMAP - REPOSITORY EXPLORER
    Dark interface with teal and violet accents
 ========================================= */
-
 .explorer-page {
   min-height: 100vh;
   display: flex;
@@ -162,7 +161,7 @@
 
 .explorer-workspace {
   min-height: 0;
-  flex: 1;
+  flex: 2;
   display: grid;
   grid-template-columns: 245px minmax(0, 1fr) 290px;
 }
