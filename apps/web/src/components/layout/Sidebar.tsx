@@ -1,5 +1,4 @@
-import { Activity, FolderGit2, Github, HelpCircle, LayoutDashboard, Network, Settings, Sparkles,
-} from "lucide-react";
+import { Activity, FolderGit2, Github, HelpCircle, LayoutDashboard, Network, Settings, Sparkles, } from "lucide-react";
 
 const navigation = [
   { label: "Overview", icon: LayoutDashboard, active: true },
